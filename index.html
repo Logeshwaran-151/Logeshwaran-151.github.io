@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logeshwaran | Data Analyst Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111827;
+      flex-wrap: wrap;
+    }
+    header h2 { color: #60a5fa; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+    .hero { padding: 90px 8%; }
+    .hero h1 { font-size: 42px; margin-bottom: 12px; }
+    .hero h2 { color: #60a5fa; margin-bottom: 15px; }
+    .hero p { max-width: 650px; color: #cbd5e1; }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 22px;
+      background: #2563eb;
+      color: white;
+      border-radius: 7px;
+      text-decoration: none;
+    }
+    section { padding: 45px 8%; }
+    section h2 { color: #60a5fa; margin-bottom: 20px; }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #172033;
+      padding: 22px;
+      border-radius: 12px;
+      border: 1px solid #26344c;
+    }
+    .card h3 { color: #93c5fd; margin-bottom: 10px; }
+    .card p { color: #cbd5e1; }
+    a { color: #93c5fd; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111827;
+      color: #9ca3af;
+    }
+    @media(max-width: 600px) {
+      .hero h1 { font-size: 32px; }
+      nav { margin-top: 12px; }
+      nav a { margin: 0 10px 0 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Logeshwaran</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Hi, I'm Logeshwaran 👋</h1>
+    <h2>Aspiring Data Analyst</h2>
+    <p>
+      B.Sc Computer Science graduate passionate about data analytics.
+      I use Python, SQL, Excel and Power BI to transform data into
+      meaningful insights and support better business decisions.
+    </p>
+    <a class="btn" href="#projects">Explore My Projects</a>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am an aspiring Data Analyst with practical learning experience
+      in data cleaning, data transformation, exploratory data analysis,
+      SQL querying and dashboard development. I am continuously
+      improving my analytical and technical skills through projects.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Python</h3><p>Pandas, NumPy, Matplotlib</p></div>
+      <div class="card"><h3>SQL</h3><p>MySQL, JOINs, GROUP BY, Aggregations</p></div>
+      <div class="card"><h3>Power BI</h3><p>Data modelling, DAX, Dashboards</p></div>
+      <div class="card"><h3>Excel</h3><p>Data cleaning, formulas, PivotTables</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>RetailNova – Retail Operations Intelligence</h3>
+        <p>
+          Analysed retail sales, product performance, inventory and
+          delivery operations using Python, Pandas, MySQL and Power BI.
+        </p>
+        <p><strong>Tools:</strong> Python, SQL, MySQL, Power BI, Excel</p>
+        <p><a href="https://github.com/Logeshwaran-151/RetailNova-Retail-Analytics" target="_blank">View GitHub Project</a></p>
+      </div>
+      <div class="card">
+        <h3>Smart Waste Detection and Analysis System</h3>
+        <p>
+          Academic project exploring AI-based waste detection and
+          classification using Python and YOLOv8.
+        </p>
+        <p><strong>Tools:</strong> Python, YOLOv8, Django, OpenCV</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/logeshwaran-s-723ab2411/" target="_blank">Visit my LinkedIn</a></p>
+    <p>GitHub: <a href="https://github.com/Logeshwaran-151" target="_blank">Visit my GitHub</a></p>
+    <p>Email: Add your professional email address here</p>
+  </section>
+
+  <footer>
+    © 2026 Logeshwaran | Data Analyst Portfolio
+  </footer>
+</body>
+</html>
